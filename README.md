@@ -32,6 +32,20 @@ The workshop covers:
 - **Real-time Performance**: YOLO's single-pass architecture enables real-time applications
 - **Transfer Learning**: Fine-tune pre-trained models for custom classes with minimal data
 
+## AI-Native Architecture Flow
+This workshop is built around the same layered system shown in `Solution architecture.png`, where the application is centered on models, context, probabilistic decisioning, human feedback, and continuous learning.
+
+Flow:
+- Data Sources & Ingestion
+- Context & Preparation
+- Model Intelligence Layer
+- Probabilistic Decisioning
+- Applications & Human Review
+- Continuous Learning Loop
+- Retrained Models
+
+The platform shifts from traditional rules/APIs to an AI-native design focused on the model as the intelligence core. It combines visual inputs, sensor data, production metadata, and historical context to make adaptive, confidence-aware decisions.
+
 ## Getting Started
 
 1. Open the [workshop.ipynb](workshop.ipynb) notebook
